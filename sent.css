@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    user-select: none;
+    min-height: 100dvh;
+    overflow: hidden;
+
+}
+
+article {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 425px;
+    display: grid;
+    gap: 263px;
+    text-align: left;
+    padding: 150px 24px 70px 24px;
+}
+
+.article-txt {
+    display: grid;
+    gap: 32px;
+}
+
+h1 {
+    color: #242742;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+h2 {
+    line-height: 150%;
+    font-size: 16px;
+    color: #242742;
+    font-weight: 400;
+}
+
+a {
+    font-weight: 700;
+    text-decoration: none;
+    color: #242742;
+    cursor: pointer;
+  
+
+}
+
+.article-txt+a {
+    display: block;
+    background-color: #242742;
+    width: 327px;
+    height: 56px;
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    border-radius: 8px;
+    display: grid;
+    place-items: center;
+      box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+
+}
+
+@media(min-width:768px) {
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    article {
+
+        padding: 64px 60px;
+        gap: 32px;
+        border-radius: 36px;
+        box-shadow: 0 15px 60px 0 rgba(0, 0, 0, 0.25);
+    }
+
+    h1 {
+        font-size: 56px;
+    }
+
+
+}
+
+@media(min-width:1440px) {
+    body {}
+
+    article {
+        width: 504px;
+    }
+    .article-txt+a:active{
+        background: linear-gradient(#FF6A3A,#FF527B);
+    }
+}

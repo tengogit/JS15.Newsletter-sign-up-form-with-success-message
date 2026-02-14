@@ -1,0 +1,26 @@
+@media(min-width:1440px) {
+    body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .container {
+        max-width: 904px;
+        padding: 32px;
+    }
+
+    .content-box {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 64px;
+    }
+
+    header {
+        order: 1;
+    }
+
+    main {
+        width: 376px;
+        margin: 71.5px 0;
+    }
+}

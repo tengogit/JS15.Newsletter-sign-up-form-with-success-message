@@ -1,0 +1,18 @@
+@media(min-width:768px){
+   body{
+    padding: 73px 80px;
+   }
+   
+    .container{
+        max-width: 608px;
+        padding: 40px ;
+        border-radius: 36px;
+    }
+    main{
+        width: 528px;
+        gap: 24px;
+    }
+    h1{
+        font-size: 56px;
+    }
+}
