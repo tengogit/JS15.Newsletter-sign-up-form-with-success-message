@@ -19,7 +19,7 @@ article {
     width: 100%;
     max-width: 425px;
     display: grid;
-    gap: 263px;
+    gap: 100px;
     text-align: left;
     padding: 150px 24px 70px 24px;
 }
